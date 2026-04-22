@@ -1,0 +1,14 @@
+streamlit 
+langchain
+langchain_community
+langchain_core
+python-dotenv
+langchain-huggingface
+langchain-qdrant
+langchain-ollama
+sentence-transformers
+unstructured[pdf]
+unstructured-inference
+ml-dtypes
+onnx==1.16.1
+qdrant-client
